@@ -2,7 +2,7 @@
   <div class="login-card">
     <!-- Logo -->
     <div class="logo-section">
-      <img src="logo.png" alt="InApp Logo" class="logo-img" />
+      <img src="inapplogo.PNG" alt="InApp Logo" class="logo-img" />
       <div class="logo-text">
         <span class="brand-name">In<span class="brand-highlight">App</span></span>
         <span class="brand-tagline">Inventory App</span>
@@ -20,7 +20,7 @@
           type="email"
           class="form-input"
           formControlName="email"
-          placeholder="name@example.com"
+          placeholder="Your email address"
           [class.input-error]="loginForm.get('email')?.invalid && loginForm.get('email')?.touched"
         />
         @if (loginForm.get('email')?.hasError('required') && loginForm.get('email')?.touched) {
