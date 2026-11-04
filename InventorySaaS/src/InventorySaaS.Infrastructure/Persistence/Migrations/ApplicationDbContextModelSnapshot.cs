@@ -1290,6 +1290,9 @@ namespace InventorySaaS.Infrastructure.Persistence.Migrations
                     b.Property<int>("ReceivedQuantity")
                         .HasColumnType("int");
 
+                    b.Property<int>("ReturnedQuantity")
+                        .HasColumnType("int");
+
                     b.Property<byte[]>("RowVersion")
                         .IsConcurrencyToken()
                         .IsRequired()
