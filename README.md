@@ -1,6 +1,5 @@
 # InventorySaaS
 
-[![Build & Deploy](https://github.com/kamrul2000/InventorySaaS/actions/workflows/main_inventorysaas.yml/badge.svg)](https://github.com/kamrul2000/InventorySaaS/actions/workflows/main_inventorysaas.yml)
 [![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Angular](https://img.shields.io/badge/Angular-19-DD0031?logo=angular&logoColor=white)](https://angular.dev/)
 [![SQL Server](https://img.shields.io/badge/SQL%20Server-2022-CC2927?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
@@ -16,7 +15,6 @@ A production-grade, multi-tenant SaaS Inventory Management System built with **A
 
 ## Table of Contents
 
-- [Screenshots](#screenshots)
 - [Highlights](#highlights)
 - [Tech Stack](#tech-stack)
 - [Architecture](#architecture)
@@ -36,55 +34,6 @@ A production-grade, multi-tenant SaaS Inventory Management System built with **A
 - [Docker](#docker)
 - [Roadmap](#roadmap)
 - [License](#license)
-
----
-
-## Screenshots
-
-
-### Dashboard — KPIs at a glance
-
-<img width="1360" height="644" alt="image" src="https://github.com/user-attachments/assets/ed41a5e6-2762-4fb5-9d4f-de43bfce97bb" />
-
-<!-- Until the screenshot exists, GitHub will show a broken image. Replace with: ![Dashboard](docs/screenshots/dashboard.png) -->
-
-### AI Product Scan — photo to draft product in one click
-
-<img width="1354" height="614" alt="image" src="https://github.com/user-attachments/assets/1323afee-72f0-468a-aae6-012798fc611a" />
-
-### AI Inventory Copilot — chat grounded in live tenant data
-
-<img width="1356" height="644" alt="image" src="https://github.com/user-attachments/assets/3fe4875e-bcf0-4ccb-9a59-d147aefddb3f" />
-
-### Product Form — manual entry with reorder level and expiry tracking
-
-<img width="1352" height="633" alt="image" src="https://github.com/user-attachments/assets/a0c9b6ea-273c-41dc-96dd-acdbac8d49ff" />
-
-### Inventory — balances per warehouse, location, and batch
-
-<img width="1362" height="633" alt="image" src="https://github.com/user-attachments/assets/dec6d0e1-6729-4c82-9d89-7ab703b36d4d" />
-
-### Purchase Order Lifecycle — draft → approve → receive
-
-<img width="1366" height="623" alt="image" src="https://github.com/user-attachments/assets/a63bb0e8-cb39-4edf-98ba-5cf32fd08dc2" />
-
-### Sales Order Lifecycle — draft → confirm → deliver
-
-<img width="1366" height="639" alt="image" src="https://github.com/user-attachments/assets/1dc2101e-190e-4b40-9031-49fbed57edb8" />
-
-### Reports — JSON and PDF exports for stock, low stock, expiry, valuation
-
-<img width="1360" height="628" alt="image" src="https://github.com/user-attachments/assets/4acd8058-3f24-42fa-819c-6226189f6778" />
-<img width="1349" height="568" alt="image" src="https://github.com/user-attachments/assets/3f315480-0c4c-4a5b-8b2c-41067cd23b58" />
-
-
-### Hangfire Dashboard — recurring low-stock and expiry jobs
-
-<img width="1349" height="548" alt="image" src="https://github.com/user-attachments/assets/8567e851-81d5-4238-a3fb-3b2faace681e" />
-
-### Swagger — full API surface with JWT auth
-
-<img width="1315" height="639" alt="image" src="https://github.com/user-attachments/assets/a658124f-3c89-4497-9476-f29af7258b24" />
 
 ---
 
