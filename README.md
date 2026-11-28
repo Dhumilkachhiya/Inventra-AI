@@ -1,13 +1,13 @@
-# InventorySaaS
+# Inventra AI
 
 [![.NET](https://img.shields.io/badge/.NET-10-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-[![Angular](https://img.shields.io/badge/Angular-19-DD0031?logo=angular&logoColor=white)](https://angular.dev/)
+[![Angular](https://img.shields.io/badge/Angular-21-DD0031?logo=angular&logoColor=white)](https://angular.dev/)
 [![SQL Server](https://img.shields.io/badge/SQL%20Server-2022-CC2927?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
 [![Hangfire](https://img.shields.io/badge/Hangfire-1.8-1F4E79)](https://www.hangfire.io/)
 [![AI: Gemini](https://img.shields.io/badge/AI-Gemini%202.5-4285F4?logo=google&logoColor=white)](https://ai.google.dev/)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary-lightgrey)](#license)
 
-A production-grade, multi-tenant SaaS Inventory Management System built with **ASP.NET Core 10** and **Angular 19**. Strict tenant isolation, role-based access, AI-assisted product onboarding, an AI inventory copilot, and the operational features a real warehouse needs: stock movements, purchase and sales orders, batch/expiry tracking, and PDF reporting.
+A production-grade, multi-tenant SaaS Inventory Management System (**Inventra AI**) built with **ASP.NET Core 10** and **Angular 21**. Strict tenant isolation, role-based access, AI-assisted product onboarding, an AI inventory copilot, and the operational features a real warehouse needs: stock movements, purchase and sales orders, batch/expiry tracking, and PDF reporting.
 
 > **Status**: actively developed. Backend and frontend are functional end-to-end with seeded demo data.
 
@@ -58,7 +58,7 @@ A production-grade, multi-tenant SaaS Inventory Management System built with **A
 | Layer           | Technology                                              |
 | --------------- | ------------------------------------------------------- |
 | Backend         | ASP.NET Core 10 Web API                                 |
-| Frontend        | Angular 19 + Angular Material                           |
+| Frontend        | Angular 21 + Angular Material                           |
 | Database        | SQL Server (EF Core 10)                                 |
 | Cache           | Redis (optional, falls back to in-memory)               |
 | Background jobs | Hangfire on SQL Server                                  |
@@ -336,8 +336,8 @@ Concurrent edits on the same record are caught via EF Core `RowVersion` columns 
 ### 1. Clone
 
 ```bash
-git clone https://github.com/kamrul2000/InventorySaaS.git
-cd InventorySaaS
+git clone https://github.com/Dhumilkachhiya/Inventra-AI.git
+cd Inventra-AI/InventorySaaS
 ```
 
 ### 2. Backend
@@ -355,10 +355,10 @@ dotnet run
 
 The API auto-migrates the database and seeds demo data on startup.
 
-- API: `https://localhost:7001`
-- Swagger: `https://localhost:7001/swagger`
-- Hangfire: `https://localhost:7001/hangfire`
-- Health: `https://localhost:7001/health`
+- API: `http://localhost:5179` (or `https://localhost:7209` with the `https` profile)
+- Swagger: `http://localhost:5179/swagger`
+- Hangfire: `http://localhost:5179/hangfire`
+- Health: `http://localhost:5179/health`
 
 ### 3. Frontend
 
